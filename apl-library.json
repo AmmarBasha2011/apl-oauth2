@@ -1,20 +1,20 @@
 {
-  "name": "oauth2",
-  "package": "oauth2",
-  "version": "1.0.0",
-  "title": "مكتبة oauth2 — مكتبة oauth2 للغة APL للغة APL",
-  "description": "مكتبة oauth2 للغة APL. كلمات عربية للغة APL تلف حزمة oauth2.",
-  "entry": "oauth2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oauth2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oauth2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oauth2"
+ "name": "oauth2",
+ "package": "oauth2",
+ "version": "1.0.0",
+ "title": "مكتبة oauth2 للغة APL",
+ "description": "مكتبة oauth2 للغة APL. كلمات عربية للغة APL تلف حزمة oauth2.",
+ "entry": "oauth2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oauth2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oauth2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oauth2"
 }
